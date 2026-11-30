@@ -29,6 +29,7 @@ fixtures = [
                     "Bank Account",
                     "Material Request",
                     "Purchase Order",
+                    "Purchase Receipt Item",
                 ],
             ],
             [
@@ -93,7 +94,8 @@ fixtures = [
                     "consignment_warehouse",
                     "is_consignment",
                     "supplier_pack_list",
-                    "consignment_sales_order"
+                    "consignment_sales_order",
+                    "verified_quantity",
                 ],
             ],
         ],
