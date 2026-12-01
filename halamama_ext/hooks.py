@@ -79,6 +79,7 @@ fixtures = [
                     "length",
                     "crm_per_pc",
                     "cost",
+                    "responsible",
                     "arabic_title",
                     "material",
                     "recommended_age",
