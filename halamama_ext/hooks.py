@@ -92,6 +92,7 @@ fixtures = [
                     "enable_product_sync",
                     "active_price_list",
                     "external",
+                    "external_wh_id",
                     "consignment_warehouse",
                     "is_consignment",
                     "supplier_pack_list",
