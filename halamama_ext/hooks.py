@@ -97,6 +97,8 @@ fixtures = [
                     "supplier_pack_list",
                     "consignment_sales_order",
                     "verified_quantity",
+                    "external_po_id",
+                    "external_po_reference",
                 ],
             ],
         ],
