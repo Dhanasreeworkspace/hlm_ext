@@ -100,6 +100,7 @@ fixtures = [
                     "verified_quantity",
                     "external_po_id",
                     "external_po_reference",
+                    "sales_channel_order_ref",
                 ],
             ],
         ],
