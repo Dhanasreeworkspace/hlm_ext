@@ -109,6 +109,7 @@ fixtures = [
                     "notes",
                     "barcode",
                     "line_item_id",
+                    "external_product_id",
                     "product_tags",
                     "image_url",
                     "gift_wrap",
