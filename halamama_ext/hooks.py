@@ -114,6 +114,7 @@ fixtures = [
                     "image_url",
                     "gift_wrap",
                     "gift_message",
+                    "sales_channel_order_status"
                 ],
             ],
         ],
