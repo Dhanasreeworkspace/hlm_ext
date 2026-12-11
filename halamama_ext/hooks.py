@@ -123,6 +123,8 @@ fixtures = [
                     "country",
                     "latitude",
                     "longitude",
+                    "custom_contact_phone",
+                    "custom_contact_email",
                 ],
             ],
         ],
