@@ -104,6 +104,7 @@ fixtures = [
                     "external_po_id",
                     "external_po_reference",
                     "sales_channel_order_ref",
+                    "sales_channel_order_id",
                     "payment_method",
                     "payment_status",
                     "notes",
