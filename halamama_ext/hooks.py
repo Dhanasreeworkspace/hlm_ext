@@ -127,7 +127,7 @@ fixtures = [
                     "longitude",
                     "custom_contact_phone",
                     "custom_contact_email",
-                    "source_order_status",
+                    "oms_order_status",
                     "last_sync_source"
                 ],
             ],
