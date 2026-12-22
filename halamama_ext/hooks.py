@@ -108,6 +108,7 @@ fixtures = [
                     "payment_method",
                     "payment_status",
                     "notes",
+                    "remarks",
                     "barcode",
                     "line_item_id",
                     "external_product_id",
